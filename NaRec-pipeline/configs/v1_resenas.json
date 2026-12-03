@@ -1,0 +1,8 @@
+{
+  "_descripcion": "Ablación V1 · Reseñas: igual que pca.json (nodos reseña WROTE/ABOUT, usuario iniciado con el promedio SBERT de sus reseñas de train, SIMILAR_GENRE, atributos de TMDB, PCA, lr 0,0001), pero SIN niveles de rating: una sola relación INTERACT usuario→película. Mide el aporte de las reseñas sin la señal de agrado. Misma partición, semillas y evaluación que pca.",
+  "run_name": "v1_resenas",
+  "interaction_relations": "single",
+  "use_review_nodes": true,
+  "user_init": "sbert_mean",
+  "epochs": 200
+}

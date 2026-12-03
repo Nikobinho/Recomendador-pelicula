@@ -1,0 +1,8 @@
+{
+  "_descripcion": "Ablación V2 · Ratings + grafo: igual que pca.json (relaciones LIKED/NEUTRAL/DISLIKED, SIMILAR_GENRE, atributos de TMDB, películas iniciadas con SBERT de sinopsis + keywords y PCA, lr 0,0001), pero SIN reseñas: sin nodos reseña y usuario iniciado al azar (Xavier). Mide el aporte de los ratings y el grafo propio sin el texto de las reseñas. Misma partición, semillas y evaluación que pca.",
+  "run_name": "v2_ratings_grafo",
+  "interaction_relations": "rating",
+  "use_review_nodes": false,
+  "user_init": "xavier",
+  "epochs": 200
+}

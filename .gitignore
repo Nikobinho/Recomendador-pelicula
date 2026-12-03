@@ -1,0 +1,32 @@
+# Entornos virtuales y caché de Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Claves y variables locales
+.env
+*.env
+!.env.example
+*KEY*
+*key*.txt
+*secret*
+
+# Datos, corridas y modelos (no se versionan)
+NaRec-pipeline/data/
+NaRec-pipeline/runs/
+NaRec-pipeline/cache/
+recoleccion/scrapper/data/
+recoleccion/MovieScrapper/data/
+*.npz
+*.npy
+*.pt
+*.pth
+*.zip
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

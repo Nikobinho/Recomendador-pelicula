@@ -1,0 +1,6 @@
+{
+  "_descripcion": "Modelo propuesto con grafo bidireccional: igual que pca.json (nodos reseña, LIKED/NEUTRAL/DISLIKED, SIMILAR_GENRE, SBERT + PCA, lr 0,0001), pero cada arista se agrega también al revés, como en el KGAT original. Así las películas reciben información de los usuarios que las vieron y de las reseñas escritas sobre ellas, y los atributos reciben de sus películas. Es el único cambio respecto a pca.json. Criterio de adopción fijado antes de correr: promedio de las 5 mejores evaluaciones de validación (NDCG@10) >= 0,126 (pca: 0,1208 + ruido 0,005).",
+  "run_name": "pca_bidireccional",
+  "add_inverse_relations": true,
+  "epochs": 200
+}

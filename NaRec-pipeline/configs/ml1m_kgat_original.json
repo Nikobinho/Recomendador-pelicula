@@ -1,0 +1,19 @@
+{
+  "_descripcion": "Benchmark ML1M (Balloccu et al., ECIR 2023) · KGAT original (Wang et al., 2019) con nuestro código: una sola relación de interacción, grafo DBpedia del benchmark + HAS_GENRE, sin SBERT (Xavier), con relaciones inversas y normalización por capa como en el paper. Mismo protocolo que ml1m_v2 (partición temporal oficial, todo lo visto es positivo y relevante) y misma tasa de aprendizaje que el KGAT original en Letterboxd (0,001). Sirve de control: el benchmark publica KGAT con NDCG@10 0,29-0,31 (su fórmula = ndcg_bench@10). Por costo computacional (557 mil pares positivos por época), en ML1M se usa lote de BPR 4.096 y máximo 100 épocas, iguales para KGAT original y V2. En test se excluye también lo visto en validación, como en el código del benchmark (batch_test.py).",
+  "run_name": "ml1m_kgat_original",
+  "dataset": "ml1m",
+  "bench_dir": "data/benchmark/ml1m/preprocessed",
+  "positives": "all",
+  "relevance": "all",
+  "interaction_relations": "single",
+  "use_review_nodes": false,
+  "use_similar_genre": false,
+  "user_init": "xavier",
+  "movie_init": "xavier",
+  "add_inverse_relations": true,
+  "normalize_layer_output": true,
+  "epochs": 100,
+  "lr": 0.001,
+  "batch_size_cf": 4096,
+  "exclude_valid_in_test": true
+}

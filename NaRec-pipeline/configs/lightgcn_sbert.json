@@ -1,0 +1,10 @@
+{
+  "_descripcion": "Comparación: LightGCN (He et al., 2020) sobre el grafo usuario–película, con la misma inicialización SBERT (reseñas de train y sinopsis, proyectadas con PCA) que el modelo propuesto, pero sin grafo de conocimiento ni nodos reseña. Hiperparámetros por defecto del paper de LightGCN (lr 0,001, L2 1e-4, 3 capas, d=64). Mide cuánto aporta el grafo de conocimiento por sobre un GNN que también tiene el texto.",
+  "run_name": "lightgcn_sbert",
+  "model": "lightgcn",
+  "use_review_nodes": false,
+  "use_similar_genre": false,
+  "lr": 0.001,
+  "l2_reg": 0.0001,
+  "epochs": 200
+}

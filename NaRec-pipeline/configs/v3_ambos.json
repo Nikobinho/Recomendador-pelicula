@@ -1,0 +1,8 @@
+{
+  "_descripcion": "Ablación V3 · Ambos (modelo propuesto): mismos parámetros que pca.json (nodos reseña + LIKED/NEUTRAL/DISLIKED + SIMILAR_GENRE + SBERT/PCA, lr 0,0001). Usa el mismo run_name 'pca', así que reutiliza las corridas ya hechas (pca, pca_s7, pca_s13) y el pipeline las salta.",
+  "run_name": "pca",
+  "interaction_relations": "rating",
+  "use_review_nodes": true,
+  "user_init": "sbert_mean",
+  "epochs": 200
+}

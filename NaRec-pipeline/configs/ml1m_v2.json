@@ -1,0 +1,17 @@
+{
+  "_descripcion": "Benchmark ML1M (Balloccu et al., ECIR 2023) · V2 Ratings + grafo: relaciones LIKED/NEUTRAL/DISLIKED desde el rating original de MovieLens, grafo DBpedia del benchmark (11 relaciones) + HAS_GENRE, películas iniciadas con SBERT (sinopsis + keywords de TMDB, tools/ml1m_tmdb.py) y PCA, usuario al azar (Xavier); sin nodos reseña (ML1M no tiene reseñas) ni SIMILAR_GENRE (un solo género por película). Protocolo del benchmark: su partición temporal 60/20/20, todo lo visto es positivo y relevante. Mismos hiperparámetros que la propuesta en Letterboxd (lr 0,0001). Por costo computacional (557 mil pares positivos por época), en ML1M se usa lote de BPR 4.096 y máximo 100 épocas, iguales para KGAT original y V2. En test se excluye también lo visto en validación, como en el código del benchmark (batch_test.py).",
+  "run_name": "ml1m_v2",
+  "dataset": "ml1m",
+  "bench_dir": "data/benchmark/ml1m/preprocessed",
+  "movies_file": "data/benchmark/ml1m/movies_tmdb.json",
+  "positives": "all",
+  "relevance": "all",
+  "interaction_relations": "rating",
+  "use_review_nodes": false,
+  "use_similar_genre": false,
+  "user_init": "xavier",
+  "movie_init": "sbert",
+  "epochs": 100,
+  "batch_size_cf": 4096,
+  "exclude_valid_in_test": true
+}

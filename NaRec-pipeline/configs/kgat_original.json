@@ -1,0 +1,13 @@
+{
+  "_descripcion": "KGAT original (Wang et al., 2019) sobre los mismos datos, sin los aportes de la propuesta: una sola relación de interacción, sin nodos reseña, sin SBERT (inicialización Xavier), sin SIMILAR_GENRE; con relaciones inversas y normalización por capa como en el paper. Misma partición, BPR y evaluación que el propuesto. Tasa de aprendizaje 0,001, elegida por validación entre {0,0001; 0,001}.",
+  "run_name": "kgat_original_lr1e-3",
+  "interaction_relations": "single",
+  "use_review_nodes": false,
+  "use_similar_genre": false,
+  "user_init": "xavier",
+  "movie_init": "xavier",
+  "add_inverse_relations": true,
+  "normalize_layer_output": true,
+  "epochs": 200,
+  "lr": 0.001
+}

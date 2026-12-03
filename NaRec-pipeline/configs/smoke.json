@@ -1,0 +1,13 @@
+{
+  "_descripcion": "Prueba de humo: pocos usuarios, pocas épocas y codificador falso. Solo verifica que todo corre; sus números no significan nada.",
+  "run_name": "smoke",
+  "smoke_users": 6,
+  "k_core": 1,
+  "text_encoder": "hash",
+  "epochs": 2,
+  "eval_every": 1,
+  "mf_epochs": 3,
+  "batch_size_cf": 512,
+  "batch_size_kg": 8192,
+  "llm_backend": "none"
+}

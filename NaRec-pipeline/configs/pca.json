@@ -1,0 +1,5 @@
+{
+  "_descripcion": "Modelo propuesto: CKG con nodos reseña, relaciones LIKED/NEUTRAL/DISLIKED, SIMILAR_GENRE e inicialización SBERT (solo reseñas de train) proyectada con PCA. Tasa de aprendizaje 0,0001, elegida por validación entre {0,0001; 0,001}.",
+  "run_name": "pca",
+  "epochs": 200
+}
